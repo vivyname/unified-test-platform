@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCase>
+    <Name>用户登录成功</Name>
+    <Step>用户在登录页面</Step>
+    <Step>输入正确的用户名和密码</Step>
+    <Step>登录成功，进入首页</Step>
+</TestCase>

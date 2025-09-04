@@ -1,0 +1,14 @@
+开始 -> 输入用户名和密码 -> 校验信息 -> 登录成功 -> 进入首页
+graph TD
+    A[开始] --> B[用户打开登录页面]
+    B --> C[用户输入用户名和密码]
+    C --> D{验证信息}
+    D -- 信息正确 --> E[生成登录令牌]
+    D -- 信息错误 --> F[显示错误提示]
+    E --> G[跳转至首页]
+    F --> C
+    G --> H[结束]
+    
+    style A fill:#f9f,stroke:#333,stroke-width:2px
+    style H fill:#f9f,stroke:#333,stroke-width:2px
+    style D fill:#ff9,stroke:#333,stroke-width:2px
